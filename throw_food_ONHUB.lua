@@ -1,12 +1,3 @@
-Here’s the full upgraded version with all 6 high-priority items + a few strong extras:
-Included:
-	•	Catch History panel (last 20 catches)
-	•	Strong glass polish + sliding active tab indicator
-	•	Stats header (Total Catches • Session Time • Status)
-	•	Panic Stop button
-	•	Cleaner & more reliable throw loop
-	•	Better spacing & visual hierarchy
-	•	Bonus: Session timer, Quick Presets (Safe / Balanced / Fast), and cleaner keybind support
 --[[
 	ONhub - Throw Food
 	Glass UI + Catch History + Full Polish
